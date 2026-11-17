@@ -1,0 +1,142 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+
+        <a class="navbar-brand" asp-controller="Home" asp-action="Index">
+            InkLore.
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active"
+                       asp-controller="Home" asp-action="Index">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#explore">
+                        Explore
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#artists">
+                        Artists
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">
+                        About
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-buttons">
+
+                <a asp-controller="Account" asp-action="Login"
+                   class="login-btn">
+                    Log In
+                </a>
+
+                <a asp-controller="Account" asp-action="Register"
+                   class="signup-btn">
+                    Join InkLore
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- LEFT CONTENT -->
+
+            <div class="col-lg-6 hero-content">
+
+                <span class="hero-label">
+                    A WORLD OF CREATIVITY
+                </span>
+
+                <h1>
+                    Every talent<br>
+                    has a <span>story.</span>
+                </h1>
+
+                <p>
+                    Discover inspiring artwork, explore creative minds,
+                    and share your artistic journey. From traditional
+                    drawings and paintings to digital illustrations
+                    and handmade creations, there's a place for every
+                    kind of art on InkLore.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a asp-controller="Account"
+                       asp-action="Register"
+                       class="primary-btn">
+                        Start Creating <span>→</span>
+                    </a>
+
+                    <a href="#explore" class="secondary-btn">
+                        Explore Artwork
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span>✦</span>
+                    A creative space for every artist and art lover.
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT IMAGE -->
+
+            <div class="col-lg-6 hero-image">
+
+                <img src="https://static.tildacdn.com/tild3933-3162-4566-a535-396333363065/__.jpg"
+                     alt="A warm, sunlit artist workspace with an open sketchbook and art supplies">
+
+                <div class="image-caption">
+
+                    <span>ART HAS NO BOUNDARIES</span>
+
+                    <p>Every creation tells a story.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

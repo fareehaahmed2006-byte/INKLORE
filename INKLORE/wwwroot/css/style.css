@@ -1,4 +1,4 @@
-﻿body {
+body {
     background-color: #F8F5F0;
     color: #292722;
     font-family: 'DM Sans', sans-serif;
@@ -1025,4 +1025,5 @@ button {
     .dashboard-section-heading h3 {
         font-size: 23px;
     }
+
 }
